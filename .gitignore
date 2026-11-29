@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.aws/
+credentials
+*.pem
+.DS_Store
+library.db
